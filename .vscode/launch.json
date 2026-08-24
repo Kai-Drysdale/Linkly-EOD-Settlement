@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "LSPOS",
+            "type": "al",
+            "request": "launch",
+            "environmentType": "OnPrem",
+            "server": "http://localhost:8080",
+            "serverInstance": "LSPOS",
+            "authentication": "Windows",
+            "startupObjectId": 10000701,
+            "breakOnError": "All",
+            "breakOnRecordWrite": "None",
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "launchBrowser": true
+        }
+    ]
+}

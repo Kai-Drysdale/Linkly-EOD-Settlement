@@ -1,0 +1,32 @@
+{
+    "id": "fa272f97-1bbe-48b2-96e2-4ad76f7fe64c",
+    "name": "Linkly EOD Settlement",
+    "publisher": "Heisenberg Technologies",
+    "version": "1.0.0.2",
+    "brief": "Settles Linkly EFTPOS during LS Central End of Day",
+    "description": "Hooks into LS Central Tender Declaration End of Day and performs Linkly settlement.",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [
+        {
+            "id": "5ecfc871-5d82-43f1-9c54-59685e82318d",
+            "name": "LS Central",
+            "publisher": "LS Retail",
+            "version": "24.0.0.286"
+        }
+    ],
+    "screenshots": [],
+    "platform": "24.0.0.0",
+    "application": "24.0.0.0",
+    "idRanges": [
+        {
+            "from": 60000,
+            "to": 60005
+        }
+    ],
+    "runtime": "13.0",
+    "target": "OnPrem"
+}
